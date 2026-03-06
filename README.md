@@ -45,6 +45,7 @@ end)
 -- GUI Hub (Interface de controle)
 local ScreenGui = Instance.new("ScreenGui", game.CoreGui)
 local ToggleButton = Instance.new("TextButton", ScreenGui)
+
 ToggleButton.Size = UDim2.new(0, 100, 0, 50)
 ToggleButton.Position = UDim2.new(0.1, 0, 0.1, 0)
 ToggleButton.Text = "Toggle Aimlock"
